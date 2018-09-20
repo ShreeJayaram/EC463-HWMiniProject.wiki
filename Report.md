@@ -59,9 +59,7 @@ System Performance: The system that we have built right now successfully identif
 
 Potential Improvements:  The system could be improved by changing the mode of detection for accurate car counting. For example, instead of keeping count of all the cars at any instant of time, there could be a system which only counts the car if it passes a certain “line” on the screen. Another potential improvement would be to identify different types of vehicles by specifying customized specifications for each type of vehicle. This could be useful because - having the same number of bicycles as cars do not necessarily contribute to the same amount of traffic or pollution and it would soon be essential to distinguish between the two. 
 
-Algorithm Chosen:
-***
- We chose to work with Python version 3.5 and with the openCV framework. This method was particularly employed because openCV provided an efficient way to read frames from a video and convert to gray scales for each of the frames while allowing us to institute a counter to count number of vehicles passing through. No user defined functions were instituted as the car counter per unit time was already specified in our original script. 
+Algorithm Chosen:   We chose to work with Python version 3.5 and with the openCV framework. This method was particularly employed because openCV provided an efficient way to read frames from a video and convert to gray scales for each of the frames while allowing us to institute a counter to count number of vehicles passing through. No user defined functions were instituted as the car counter per unit time was already specified in our original script. 
 
 
 **Sources:**
