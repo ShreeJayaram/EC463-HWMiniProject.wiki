@@ -14,3 +14,4 @@ An increase in population in city limits often correlates to higher vehicle cong
 
 Qinglang Yu: coding (Opencv), counting algorithm, test data, camera setup. Shree Jayaram: installed OS, python installation on Pi, hardware wire-up, report write-up.
 
+**Please check out the "Vehicles Detection Report" page for more details!!**
